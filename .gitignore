@@ -1,0 +1,9 @@
+config.php
+.env
+.env.*
+!.env.example
+.vscode/
+*.log
+*.bak
+.DS_Store
+Thumbs.db
